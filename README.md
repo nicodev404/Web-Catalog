@@ -83,7 +83,7 @@ Run the application using Visual Studio (`F5`).
 
 ## Live Demo
 
-[View Web Catalog](https://nicodevwebcatalog.somee.com)
+[View Web Catalog](http://nicodevwebcatalog.somee.com)
 
 ---
 

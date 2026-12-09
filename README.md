@@ -1,76 +1,94 @@
+# Web Catalog
 
-
-# 🟪 Web Catalog
-
-A web application built with **ASP.NET Web Forms** to manage an online product catalog.
-
-<p>
-  <img src="https://img.shields.io/badge/C%23-68217A?style=flat-square&logo=csharp&logoColor=white" alt="C#">
-  <img src="https://img.shields.io/badge/ASP.NET-Web%20Forms-8A4FFF?style=flat-square" alt="ASP.NET Web Forms">
-  <img src="https://img.shields.io/badge/.NET%20Framework-4.8-512BD4?style=flat-square" alt=".NET Framework 4.8">
-  <img src="https://img.shields.io/badge/SQL%20Server-0078D4?style=flat-square" alt="SQL Server">
-  <img src="https://img.shields.io/badge/CRUD-555555?style=flat-square" alt="CRUD">
+<p align="center">
+  <img src="https://img.shields.io/badge/C%23-8B5CF6?style=flat-square&logo=csharp&logoColor=white" />
+  <img src="https://img.shields.io/badge/ASP.NET_Web_Forms-8B5CF6?style=flat-square&logo=dotnet&logoColor=white" />
+  <img src="https://img.shields.io/badge/.NET_Framework_4.8-8B5CF6?style=flat-square&logo=dotnet&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQL_Server-8B5CF6?style=flat-square&logo=microsoftsqlserver&logoColor=white" />
+  <img src="https://img.shields.io/badge/Bootstrap-8B5CF6?style=flat-square&logo=bootstrap&logoColor=white" />
 </p>
 
-<table>
-  <tr>
-    <td width="55%" valign="top">
-      <h2>🖥️ About the Project</h2>
-      <p>
-        Web Catalog is an online catalog with an administration panel for managing products.
-        It includes user and admin roles, product search, and dynamic filtering.
-        The application follows a layered architecture and connects to SQL Server using stored procedures.
-      </p>
-      <!-- Add your actual screenshot at images/web-catalog.png. -->
-      <p align="center">
-        <img src="./images/web-catalog.png" alt="Web Catalog application screenshot" width="100%">
-      </p>
-      <h2>📁 Project Structure</h2>
-      <pre>Web-Catalog/
-├── AppFinal/           # ASP.NET Web Forms application
-├── Control/            # Application logic
-├── Model/              # Data access and models
-├── README.md
-└── TPFinalNivel3_CarranzaFabricio.sln</pre>
-    </td>
-    <td width="45%" valign="top">
-      <h2>⚙️ Features</h2>
-      <ul>
-        <li>Product management (create, read, update, delete)</li>
-        <li>Role-based authentication (user/admin)</li>
-        <li>Administrative panel</li>
-        <li>Dynamic filters and advanced search</li>
-        <li>SQL Server database integration</li>
-      </ul>
-      <h2>🛠️ Technologies</h2>
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg" width="24" height="24" align="absmiddle" alt="C#"> &nbsp; <strong>C#</strong>
+A web application developed with **C# and ASP.NET Web Forms**, designed to manage an online product catalog.
+
+The application provides product management, advanced search and filtering, user authentication, and an administrative panel.
+
+<p align="center">
+  <img src="images/web-catalog.png" alt="Web Catalog Preview" width="850" />
 </p>
 
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dot-net/dot-net-original.svg" width="24" height="24" align="absmiddle" alt=".NET"> &nbsp; <strong>ASP.NET Web Forms / .NET Framework 4.8</strong>
-</p>
+---
 
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-original.svg" width="24" height="24" align="absmiddle" alt="SQL Server"> &nbsp; <strong>SQL Server</strong>
-</p>
+## Features
 
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg" width="24" height="24" align="absmiddle" alt="Bootstrap"> &nbsp; <strong>Bootstrap, HTML &amp; CSS</strong>
-</p>
-      <h2>🚀 Getting Started</h2>
-      <ol>
-        <li>Clone the repository.</li>
-        <li>Open <code>TPFinalNivel3_CarranzaFabricio.sln</code> in Visual Studio on Windows.</li>
-        <li>Set up the SQL Server database <code>CATALOGO_WEB_DB</code>, including its required tables and stored procedures.</li>
-        <li>Update the <code>cadenaConexion</code> connection string in <code>AppFinal/Web.config</code>.</li>
-        <li>Run the web application using Visual Studio (F5).</li>
-      </ol>
-    </td>
-  </tr>
-</table>
+- Product management (CRUD operations).
+- User authentication and role-based authorization (User / Admin).
+- Administrative panel.
+- Dynamic product filters.
+- Advanced search functionality.
+- Product details and information.
+- SQL Server database integration using stored procedures.
+- Layered architecture.
 
-### 🔗 Links
+## Technologies
 
-- **[Live App](http://nicodevwebcatalog.somee.com)**
-- **[Source Code](https://github.com/nicodev404/Web-Catalog)**
+| Technology | Purpose |
+|---|---|
+| C# | Programming language |
+| ASP.NET Web Forms | Web development |
+| .NET Framework 4.8 | Application framework |
+| SQL Server | Database |
+| Bootstrap | Responsive UI |
+| HTML, CSS & JavaScript | Frontend |
+| ADO.NET | Data access |
+
+## Project Structure
+
+The application follows a layered architecture:
+
+| Project | Description |
+|---|---|
+| AppFinal | ASP.NET Web Forms application |
+| Control | Business logic |
+| Model | Data access and models |
+
+## Getting Started
+
+### Requirements
+
+- Visual Studio (Windows).
+- .NET Framework 4.8.
+- SQL Server.
+
+### Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/nicodev404/Web-Catalog.git
+```
+
+Open the solution file:
+
+```text
+TPFinalNivel3_CarranzaFabricio.sln
+```
+
+Configure the SQL Server database:
+
+1. Create the `CATALOGO_WEB_DB` database.
+2. Set up the required tables and stored procedures.
+3. Configure the `cadenaConexion` connection string in `AppFinal/Web.config`.
+
+Run the application using Visual Studio (`F5`).
+
+## Live Demo
+
+[View Web Catalog](https://nicodevwebcatalog.somee.com)
+
+---
+
+## Author
+
+**NicoDev**
+
+[GitHub](https://github.com/nicodev404)
